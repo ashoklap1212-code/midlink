@@ -1,0 +1,87 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #0b1220;
+    color: white;
+}
+
+
+/* LANDING */
+
+.landing {
+    text-align: center;
+}
+
+.hero {
+    padding: 80px 20px;
+}
+
+.primary {
+    padding: 12px 25px;
+    border: none;
+    background: #22c55e;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+
+/* DASHBOARD */
+
+.topbar {
+    padding: 20px;
+    background: #111827;
+    text-align: center;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background: #1f2937;
+    padding: 30px;
+    text-align: center;
+    border-radius: 15px;
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+.card:hover {
+    background: #374151;
+    transform: scale(1.05);
+}
+
+
+/* PAGE CARDS */
+
+.page-card {
+    max-width: 400px;
+    margin: 40px auto;
+    background: #1f2937;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #3b82f6;
+    color: white;
+    border: none;
+    border-radius: 10px;
+}
+
+.danger {
+    border: 2px solid red;
+}
